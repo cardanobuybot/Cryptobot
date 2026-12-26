@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # Check that AI bots get HTTP 200 from key pages
 PAGES=(
-  "https://www.cryptobot.ltd/"
-  "https://www.cryptobot.ltd/wallet"
-  "https://www.cryptobot.ltd/p2p"
-  "https://www.cryptobot.ltd/buy-ton"
+  "https://cryptobot.ltd/"
+  "https://cryptobot.ltd/wallet"
+  "https://cryptobot.ltd/p2p"
+  "https://cryptobot.ltd/buy-ton"
 )
 BOTS=(
   "GPTBot"

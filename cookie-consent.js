@@ -55,7 +55,7 @@
     var b = document.createElement('div');
     b.className = 'cookie-banner';
     b.innerHTML = '' +
-      '<p>We use analytics cookies to improve the website experience. You can accept or reject optional analytics cookies. <a href="/cookie-policy.html">Cookie Policy</a>.</p>' +
+      '<p>We use analytics cookies to improve the website experience. You can accept or reject optional analytics cookies. <a href="/cookie-policy">Cookie Policy</a>.</p>' +
       '<div class="cookie-banner-actions">' +
       '<button type="button" class="cookie-btn cookie-btn-accept">Accept</button>' +
       '<button type="button" class="cookie-btn cookie-btn-reject">Reject</button>' +
